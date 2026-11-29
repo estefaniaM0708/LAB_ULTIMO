@@ -13,7 +13,7 @@
 Ana Sofía Aguirre Londoño (7004627) · Alix Estefanía Maldonado (7004640)
 Profesor: Diego Alejandro Barragán
 
-<img src="docs/img/carro_real_pista2.jpg" width="620" alt="Robot móvil sobre la pista #2">
+<img src="carro_real_pista2.jpg" width="620" alt="Robot móvil sobre la pista #2">
 
 *El robot construido siguiendo la franja azul de la pista #2.*
 
@@ -176,7 +176,7 @@ VEL_GIRO_MIN = 65   # % mínimo al girar en su sitio (una llanta adelante y otra
 
 ### Esquema eléctrico del diseño (Corte 2)
 
-<img src="docs/img/esquema_electrico_diseno.png" width="820" alt="Esquema eléctrico del diseño">
+<img src="esquema_electrico_diseno.png" width="820" alt="Esquema eléctrico del diseño">
 
 ### Sensores: diseño vs construido
 
@@ -248,13 +248,13 @@ python -m mpremote connect list
 
 | Vista frontal | Vista trasera |
 |---|---|
-| <img src="docs/img/cad_frontal.png" width="380"> | <img src="docs/img/cad_trasera.png" width="380"> |
+| <img src="cad_frontal.png" width="380"> | <img src="cad_trasera.png" width="380"> |
 
 | Plano 1 · base inferior | Plano 2 · base superior |
 |---|---|
-| <img src="docs/img/plano1_base_inferior.png" width="430"> | <img src="docs/img/plano2_base_superior.png" width="330"> |
+| <img src="plano1_base_inferior.png" width="430"> | <img src="plano2_base_superior.png" width="330"> |
 
-<img src="docs/img/plano3_lateral.png" width="560" alt="Plano 3, vista lateral">
+<img src="plano3_lateral.png" width="560" alt="Plano 3, vista lateral">
 
 ### Comparación
 
@@ -340,7 +340,7 @@ Colores: 0 desconocido · 1 negro · 2 blanco · 3 rojo · 4 amarillo · 5 verde
 
 ### Lo que llega al PC
 
-<img src="docs/img/telemetria_maestro.png" width="520" alt="Líneas JSON que imprime el maestro">
+<img src="telemetria_maestro.png" width="520" alt="Líneas JSON que imprime el maestro">
 
 ```json
 {"conectado": true, "modo": "manual", "estado": "DETENIDO", "rumbo_actual": 260.5,
@@ -405,7 +405,7 @@ Sin eco → 400 cm; menos de 2 cm → lectura imposible (400 cm). El resultado e
 
 Si se gira el sensor una vuelta, los puntos $(x, y)$ medidos deberían formar un círculo centrado en el origen. En el carro, los imanes de los motores y el acero lo **desplazan** (hierro duro) y lo **ovalan**. Por eso, sin calibrar, el carro marcaba **248° apuntando al norte**:
 
-<img src="docs/img/brujula_sin_calibrar.png" width="560" alt="Brújula sin calibrar">
+<img src="brujula_sin_calibrar.png" width="560" alt="Brújula sin calibrar">
 
 La calibración mide el círculo una vez y guarda en `brujula.json` el centro, la escala, la inversión y el norte:
 
@@ -554,7 +554,7 @@ Lee el USB **carácter por carácter** con `select.poll`, así nunca se bloquea.
 
 ## 🖥️ Aplicación en Streamlit y asistente IRIS
 
-<img src="docs/img/dashboard_iris.png" width="820" alt="Dashboard I.R.I.S.">
+<img src="dashboard_iris.png" width="820" alt="Dashboard I.R.I.S.">
 
 ### Diseño de la interfaz
 
@@ -569,7 +569,7 @@ La columna en vivo usa `@st.fragment(run_every=0.3)`: solo esa parte se refresca
 
 | Corte 2 · app probada con el simulador por Wi-Fi | Robot construido · dashboard I.R.I.S. |
 |---|---|
-| <img src="docs/img/app_simulador_corte2.png" width="400"> | <img src="docs/img/dashboard_iris.png" width="400"> |
+| <img src="app_simulador_corte2.png" width="400"> | <img src="dashboard_iris.png" width="400"> |
 
 Comparación con el Corte 2: allí la app pedía `/estado` por HTTP a 5 Hz a una IP. Ahora lee el JSON que imprime el maestro por USB, y en la barra lateral se elige el **puerto COM**, no una IP.
 
@@ -607,13 +607,13 @@ flowchart LR
 
 | Pista 1 (simulada) | Pista 2 (simulada) | Pista 3 (simulada) |
 |---|---|---|
-| <img src="docs/img/pybullet_pista1.jpg" width="260"> | <img src="docs/img/pybullet_pista2.jpg" width="260"> | <img src="docs/img/pybullet_pista3.jpg" width="260"> |
+| <img src="pybullet_pista1.jpg" width="260"> | <img src="pybullet_pista2.jpg" width="260"> | <img src="pybullet_pista3.jpg" width="260"> |
 
 ### Pista #2 real
 
 | Pista construida | Robot en la pista |
 |---|---|
-| <img src="docs/img/pista2_real.jpg" width="330"> | <img src="docs/img/carro_real_pista2.jpg" width="420"> |
+| <img src="pista2_real.jpg" width="330"> | <img src="carro_real_pista2.jpg" width="420"> |
 
 Circuito **cerrado en forma de estrella**, pintado sobre papel blanco, con franjas anchas de **amarillo, rojo, verde y azul** y curvas en S cerradas. El blanco es "fuera de la pista".
 
@@ -681,7 +681,7 @@ CARRO_JARVIS/
 │   ├── iniciar_celular.py                 # https para usar el micrófono en el celular
 │   ├── tests/                             # pruebas con pytest
 │   └── requirements.txt
-└── docs/img/                              # imágenes de este README
+└── *.png / *.jpg                         # imágenes de este README (en la raíz)
 ```
 
 ---
